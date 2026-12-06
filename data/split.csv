@@ -1,0 +1,224 @@
+source,val_filename,original_filename,split,new_path
+baksos_build,val_001.jpg,001_Drive1_13 -11_Kamper_semen bosowa.jpg,test,datasets/dataset_baksos_build/val/val_001.jpg
+baksos_build,val_002.jpg,002_Drive1_13 -11_Kamper_refil lem tembsk dan lakban kain.jpg,train,data/personal/train/real_baksos_build_002.jpg
+baksos_build,val_003.jpg,"003_Drive1_13 -11_Kamper_nyz, lampu, 3mjpg.jpg",test,datasets/dataset_baksos_build/val/val_003.jpg
+baksos_build,val_004.jpg,004_Drive1_13 -11_Kamper_triplek dan kuas lukis.jpg,test,datasets/dataset_baksos_build/val/val_004.jpg
+baksos_build,val_005.jpg,005_Drive1_27-10_Acara_Balon.jpg,train,data/personal/train/real_baksos_build_005.jpg
+baksos_build,val_006.jpg,006_Drive1_27-10_Acara_Fotocopy.jpg,train,data/personal/train/real_baksos_build_006.jpg
+baksos_build,val_007.jpg,007_Drive1_27-10_Acara_Hadiah games 1.jpg,train,data/personal/train/real_baksos_build_007.jpg
+baksos_build,val_008.jpg,008_Drive1_27-10_Acara_Hadiah games 2.jpg,train,data/personal/train/real_baksos_build_008.jpg
+baksos_build,val_009.jpg,009_Drive1_27-10_Acara_Kertas Kraft Coklat.jpg,train,data/personal/train/real_baksos_build_009.jpg
+baksos_build,val_010.jpg,010_Drive1_28-10_Acara_Kertas Kraft Coklat.jpg,train,data/personal/train/real_baksos_build_010.jpg
+baksos_build,val_011.jpg,011_Drive1_27-10_kamper_cat aga gold.jpg,train,data/personal/train/real_baksos_build_011.jpg
+baksos_build,val_012.jpg,"012_Drive1_27-10_kamper_semen, cat prada, nachi.jpg",test,datasets/dataset_baksos_build/val/val_012.jpg
+baksos_build,val_013.jpg,013_Drive1_27-10_kamper_picolux.jpg,train,data/personal/train/real_baksos_build_013.jpg
+baksos_build,val_014.jpg,014_Drive1_9-10_rohani_inkoor 3.jpg,train,data/personal/train/real_baksos_build_014.jpg
+baksos_build,val_015.jpg,015_Drive1_8-10_kamper_tiner.jpg,test,datasets/dataset_baksos_build/val/val_015.jpg
+baksos_build,val_016.jpg,016_Drive1_8-10_kamper_amplas.jpg,train,data/personal/train/real_baksos_build_016.jpg
+baksos_build,val_017.jpg,017_Drive1_8-10_kamper_wiigloss.jpg,train,data/personal/train/real_baksos_build_017.jpg
+baksos_build,val_018.jpg,018_Drive1_14-10_transport_angkut besi.jpg,test,datasets/dataset_baksos_build/val/val_018.jpg
+baksos_build,val_019.jpg,"023_Drive1_30-9_kamper_pipa, sock, tee.jpg",test,datasets/dataset_baksos_build/val/val_019.jpg
+baksos_build,val_020.jpg,024_Drive1_2-10_kamper_thinner.jpg,test,datasets/dataset_baksos_build/val/val_020.jpg
+baksos_build,val_021.jpg,025_Drive1_30-09_Rohani_Rapat Umum 2.jpg,train,data/personal/train/real_baksos_build_021.jpg
+baksos_build,val_022.jpg,028_Drive1_15-09_kamper_triplek.jpg,train,data/personal/train/real_baksos_build_022.jpg
+baksos_build,val_023.jpg,030_Drive1_06-09_kamper_amplas dan paku.jpg,train,data/personal/train/real_baksos_build_023.jpg
+baksos_build,val_024.jpg,031_Drive1_16-8_Rohani_Matur Piuning Baksos 2.jpg,train,data/personal/train/real_baksos_build_024.jpg
+baksos_build,val_025.jpg,033_Drive1_16-8_Rohani_Matur Piuning Baksos 1.jpg,train,data/personal/train/real_baksos_build_025.jpg
+baksos_build,val_026.jpg,034_Drive1_12-8_Rohani_Rapat Inkoor Perdana.jpg,train,data/personal/train/real_baksos_build_026.jpg
+baksos_build,val_027.jpg,035_Drive1_28-8_Rohani_Rapat Perdana Baksos.jpg,train,data/personal/train/real_baksos_build_027.jpg
+baksos_build,val_028.jpg,036_Drive1_5-8_Rohani_Nunas Baos Baksos 2.jpg,train,data/personal/train/real_baksos_build_028.jpg
+baksos_build,val_029.jpg,037_Drive1_5-8_Rohani_Nunas Baos Baksos.jpg,train,data/personal/train/real_baksos_build_029.jpg
+baksos_build,val_030.jpg,038_Drive2_WhatsApp Image 2024-10-22 at 17.07.11.jpg,train,data/personal/train/real_baksos_build_030.jpg
+baksos_build,val_031.jpg,039_Drive2_WhatsApp Image 2024-10-22 at 16.23.43.jpg,test,datasets/dataset_baksos_build/val/val_031.jpg
+baksos_build,val_032.jpg,041_Drive2_WhatsApp Image 2024-10-21 at 19.26.25.jpg,train,data/personal/train/real_baksos_build_032.jpg
+baksos_build,val_033.jpg,043_Drive2_WhatsApp Image 2024-11-01 at 17.27.05.jpg,test,datasets/dataset_baksos_build/val/val_033.jpg
+baksos_build,val_034.jpg,044_Drive2_WhatsApp Image 2024-11-01 at 01.01.19.jpg,train,data/personal/train/real_baksos_build_034.jpg
+baksos_build,val_035.jpg,045_Drive2_kegiatan dan inovasi tgl 18_halaman_03.jpg,train,data/personal/train/real_baksos_build_035.jpg
+baksos_build,val_036.jpg,045_Drive2_kegiatan dan inovasi tgl 18_halaman_04.jpg,train,data/personal/train/real_baksos_build_036.jpg
+baksos_build,val_037.jpg,045_Drive2_kegiatan dan inovasi tgl 18_halaman_05.jpg,train,data/personal/train/real_baksos_build_037.jpg
+baksos_build,val_038.jpg,045_Drive2_kegiatan dan inovasi tgl 18_halaman_06.jpg,train,data/personal/train/real_baksos_build_038.jpg
+baksos_build,val_039.jpg,049_Drive2_Inovasi IoT.jpg,test,datasets/dataset_baksos_build/val/val_039.jpg
+baksos_build,val_040.jpg,050_Drive2_WhatsApp Image 2024-10-02 at 09.28.34.jpg,train,data/personal/train/real_baksos_build_040.jpg
+baksos_build,val_041.jpg,051_Drive2_Paper Bag.jpg,train,data/personal/train/real_baksos_build_041.jpg
+baksos_build,val_042.jpg,052_Drive2_Rapat umum III.jpg,train,data/personal/train/real_baksos_build_042.jpg
+baksos_build,val_043.jpg,053_Drive2_rapat umumIV.jpg,test,datasets/dataset_baksos_build/val/val_043.jpg
+baksos_build,val_044.jpg,054_Drive2_Rapat Perdana_halaman_01.jpg,test,datasets/dataset_baksos_build/val/val_044.jpg
+baksos_build,val_045.jpg,055_Drive2_Rapat Umum 1_halaman_01.jpg,train,data/personal/train/real_baksos_build_045.jpg
+baksos_build,val_046.jpg,056_Drive2_Matur Piuning_halaman_01.jpg,train,data/personal/train/real_baksos_build_046.jpg
+baksos_build,val_047.jpg,066_Drive2_WhatsApp Image 2024-10-31 at 19.47.27.jpg,train,data/personal/train/real_baksos_build_047.jpg
+baksos_build,val_048.jpg,068_Drive2_WhatsApp Image 2024-10-31 at 11.26.35.jpg,train,data/personal/train/real_baksos_build_048.jpg
+baksos_build,val_049.jpg,069_Drive2_snack box.jpg,train,data/personal/train/real_baksos_build_049.jpg
+baksos_build,val_050.jpg,070_Drive2_hadiah games_halaman_01.jpg,test,datasets/dataset_baksos_build/val/val_050.jpg
+baksos_build,val_051.jpg,071_Drive3_[MOU] PD_01_8 Agustus 2026.jpg,train,data/personal/train/real_baksos_build_051.jpg
+baksos_build,val_052.jpg,074_Drive3_[Mixue] Inti_13_10 Oktober 2026.jpg,train,data/personal/train/real_baksos_build_052.jpg
+baksos_build,val_053.jpg,075_Drive3_[Lakban] Kamper_09_9 Oktober 2026.jpg,test,datasets/dataset_baksos_build/val/val_053.jpg
+baksos_build,val_054.jpg,076_Drive3_[Baterai AA] Kamper_08_9 Oktober 2026.jpg,test,datasets/dataset_baksos_build/val/val_054.jpg
+baksos_build,val_055.jpg,077_Drive3_[Banten Penutupan] Konsumroh_20_9 Oktober 2026.jpg,test,datasets/dataset_baksos_build/val/val_055.jpg
+baksos_build,val_056.jpg,078_Drive3_[Gladi Penutupan] Konsumroh_19_8 Oktober 2026.jpg,train,data/personal/train/real_baksos_build_056.jpg
+baksos_build,val_057.jpg,079_Drive3_[Print Sertif Pembicara] Pubdok_06_9 Oktober 2026_halaman_01.jpg,train,data/personal/train/real_baksos_build_057.jpg
+baksos_build,val_058.jpg,079_Drive3_[Print Sertif Pembicara] Pubdok_06_9 Oktober 2026_halaman_02.jpg,train,data/personal/train/real_baksos_build_058.jpg
+baksos_build,val_059.jpg,080_Drive3_[Bingkai Sertifikat Pembicara Moderator] Acara_01_9 Oktober 2026.jpg,train,data/personal/train/real_baksos_build_059.jpg
+baksos_build,val_060.jpg,081_Drive3_[Print Surat] Inti_10_6 Oktober 2026.jpg,train,data/personal/train/real_baksos_build_060.jpg
+baksos_build,val_061.jpg,082_Drive3_[Print Sertif] Pubdok_04_5 Oktober 2026.jpg,train,data/personal/train/real_baksos_build_061.jpg
+baksos_build,val_062.jpg,083_Drive3_[Print Sertif Ulang] Pubdok_05_6 Oktober 2026.jpg,test,datasets/dataset_baksos_build/val/val_062.jpg
+baksos_build,val_063.jpg,084_Drive3_[Lakban] Kamper_07_18 September 2026.jpg,train,data/personal/train/real_baksos_build_063.jpg
+baksos_build,val_064.jpg,085_Drive3_[Lakban Hitam] Kamper_06_17 September 2026.jpg,test,datasets/dataset_baksos_build/val/val_064.jpg
+baksos_build,val_065.jpg,086_Drive3_[Fotocopy Berwarna SK] Inti_08_17 September.jpg,test,datasets/dataset_baksos_build/val/val_065.jpg
+baksos_build,val_066.jpg,087_Drive3_[Bingkisan Jenguk Maba] Inti_07_14 September 2026.jpg,test,datasets/dataset_baksos_build/val/val_066.jpg
+baksos_build,val_067.jpg,088_Drive3_[Print Absen Peserta Penutupan] Kesekre_05_18 September 2026.jpg,test,datasets/dataset_baksos_build/val/val_067.jpg
+baksos_build,val_068.jpg,089_Drive3_[Print Absen Panit Basis Data] Inti_09_18 September 2026.jpg,test,datasets/dataset_baksos_build/val/val_068.jpg
+baksos_build,val_069.jpg,091_Drive3_[Banten Basis Data] Konsumroh_17_17 September 2026.jpg,train,data/personal/train/real_baksos_build_069.jpg
+baksos_build,val_070.jpg,092_Drive3_[Konsumsi Pelatihan Alprog] Konsumroh_16_11 September 2026.jpg,train,data/personal/train/real_baksos_build_070.jpg
+baksos_build,val_071.jpg,093_Drive3_[Snackbox Pelatihan Alprog] Konsumroh_15_11 September 2026.jpg,train,data/personal/train/real_baksos_build_071.jpg
+baksos_build,val_072.jpg,095_Drive3_[Banten Rapum 2] Konsumroh_05_16 Juli 2026.jpg,train,data/personal/train/real_baksos_build_072.jpg
+baksos_build,val_073.jpg,096_Drive3_[Konsumsi Pelatihan Jarkom] Konsumroh_13_5 September 2026.jpg,test,datasets/dataset_baksos_build/val/val_073.jpg
+baksos_build,val_074.jpg,097_Drive3_[Air Isi Ulang Pembukaan] Konsumroh_12_4 September 2026.jpg,train,data/personal/train/real_baksos_build_074.jpg
+baksos_build,val_075.jpg,098_Drive3_[Banten Pembukaan dan Jarkom] Konsumroh_11_4 September 2026_halaman_01.jpg,train,data/personal/train/real_baksos_build_075.jpg
+baksos_build,val_076.jpg,098_Drive3_[Banten Pembukaan dan Jarkom] Konsumroh_11_4 September 2026_halaman_02.jpg,test,datasets/dataset_baksos_build/val/val_076.jpg
+baksos_build,val_077.jpg,099_Drive3_[Banten Gladi Pembukaan] Konsumroh_10_4 September 2026.jpg,test,datasets/dataset_baksos_build/val/val_077.jpg
+baksos_build,val_078.jpg,100_Drive3_[Nametag] Pubdok_01_31 Agustus 2026.jpg,train,data/personal/train/real_baksos_build_078.jpg
+baksos_build,val_079.jpg,101_Drive3_[Keperluan Hari H] Inti_06_4 September 2026.jpg,train,data/personal/train/real_baksos_build_079.jpg
+baksos_build,val_080.jpg,102_Drive3_[Banten Ratek] Konsumroh_08_31 Agustus 2026.jpg,train,data/personal/train/real_baksos_build_080.jpg
+baksos_build,val_081.jpg,103_Drive3_[Snackbox Pembukaan dan Jarkom] Konsumroh_09_2 September 2026.jpg,train,data/personal/train/real_baksos_build_081.jpg
+baksos_build,val_082.jpg,104_Drive3_[Klip] Kesekre_04_4 September 2026.jpg,train,data/personal/train/real_baksos_build_082.jpg
+baksos_build,val_083.jpg,105_Drive3_[Cue Card] Pubdok_03_4 September 2026.jpg,train,data/personal/train/real_baksos_build_083.jpg
+baksos_build,val_084.jpg,106_Drive3_[Backdrop] Pubdok_02_3 September 2026.jpg,train,data/personal/train/real_baksos_build_084.jpg
+baksos_build,val_085.jpg,108_Drive3_04_18 Agustus 2026_Print Surat.jpg,train,data/personal/train/real_baksos_build_085.jpg
+baksos_build,val_086.jpg,109_Drive3_[Air Isi Ulang Verif] Konsumroh_07_15 Agustus 2026.jpg,test,datasets/dataset_baksos_build/val/val_086.jpg
+baksos_build,val_087.jpg,110_Drive3_[Print Absen Peserta] Kesekre_03_15 Agustus 2026.jpg,train,data/personal/train/real_baksos_build_087.jpg
+baksos_build,val_088.jpg,111_Drive3_[Banten Verifikasi Software dan Hardware] Konsumroh_0_14 Agustus 2026.jpg,train,data/personal/train/real_baksos_build_088.jpg
+baksos_build,val_089.jpg,112_Drive3_[Print Absen Panitia] Inti_03_14 Agustus 2026.jpg,train,data/personal/train/real_baksos_build_089.jpg
+baksos_build,val_090.jpg,114_Drive3_[Perbanyak Proposal] Kesekre_02_12 Juli 2026_halaman_01.jpg,test,datasets/dataset_baksos_build/val/val_090.jpg
+baksos_build,val_091.jpg,114_Drive3_[Perbanyak Proposal] Kesekre_02_12 Juli 2026_halaman_02.jpg,train,data/personal/train/real_baksos_build_091.jpg
+baksos_build,val_092.jpg,115_Drive3_[Print Absen dan SIK] Kesekre_01_29 Juni 2026.jpg,train,data/personal/train/real_baksos_build_092.jpg
+baksos_build,val_093.jpg,117_Drive3_[Print Proposal] Inti_01_23 Juni 2026.jpg,test,datasets/dataset_baksos_build/val/val_093.jpg
+baksos_build,val_094.jpg,118_Drive3_[Matur Piuning] Konsumroh_04_20 Juni 2026_halaman_01.jpg,train,data/personal/train/real_baksos_build_094.jpg
+baksos_build,val_095.jpg,118_Drive3_[Matur Piuning] Konsumroh_04_20 Juni 2026_halaman_02.jpg,test,datasets/dataset_baksos_build/val/val_095.jpg
+baksos_build,val_096.jpg,119_Drive3_[Nunas Baos] Konsumroh_03_10 Juni 2026_halaman_01.jpg,train,data/personal/train/real_baksos_build_096.jpg
+baksos_build,val_097.jpg,119_Drive3_[Nunas Baos] Konsumroh_03_10 Juni 2026_halaman_02.jpg,test,datasets/dataset_baksos_build/val/val_097.jpg
+baksos_build,val_098.jpg,121_Drive3_[Take Oprec] Konsumroh_01_4 Juni 2026.jpg,test,datasets/dataset_baksos_build/val/val_098.jpg
+baksos_build,val_099.jpg,122_Drive5_PD_gorengan 100k (16 September).jpg,train,data/personal/train/real_baksos_build_099.jpg
+baksos_build,val_100.jpg,123_Drive5_PD_10 air 10 teh pucuk (16 September).jpg,train,data/personal/train/real_baksos_build_100.jpg
+baksos_build,val_101.jpg,125_Drive5_INTI_11_09_2024_Print Berkas Pendanaan.jpg,train,data/personal/train/real_baksos_build_101.jpg
+baksos_build,val_102.jpg,126_Drive5_INTI_16_9_ 2024_Print Absensi Sosialisasi.jpg,test,datasets/dataset_baksos_build/val/val_102.jpg
+baksos_build,val_103.jpg,127_Drive5_PD_105k gorengan (15 September).jpg,train,data/personal/train/real_baksos_build_103.jpg
+baksos_build,val_104.jpg,128_Drive5_PD_es batu (15 September).jpg,train,data/personal/train/real_baksos_build_104.jpg
+baksos_build,val_105.jpg,129_Drive5_PD_po nasi (15 September).jpg,test,datasets/dataset_baksos_build/val/val_105.jpg
+baksos_build,val_106.jpg,130_Drive5_PD_50k gorengan (10 September).jpg,train,data/personal/train/real_baksos_build_106.jpg
+baksos_build,val_107.jpg,131_Drive5_PD_20 risol (10 September).jpg,train,data/personal/train/real_baksos_build_107.jpg
+baksos_build,val_108.jpg,133_Drive5_PD_teh pucuk 1 dus (10 September).jpg,train,data/personal/train/real_baksos_build_108.jpg
+baksos_build,val_109.jpg,134_Drive5_Kamper_15_09_2024_Lakban.jpg,train,data/personal/train/real_baksos_build_109.jpg
+baksos_build,val_110.jpg,135_Drive5_Kamper_15_09_2024_fitting lampu.jpg,train,data/personal/train/real_baksos_build_110.jpg
+baksos_build,val_111.jpg,136_Drive5_Kamper_15_09_2024_Lampu.jpg,train,data/personal/train/real_baksos_build_111.jpg
+baksos_build,val_112.jpg,137_Drive5_PUBDOK_13_09_2024_Backdrop dan Sertif Simbolis.jpg,test,datasets/dataset_baksos_build/val/val_112.jpg
+baksos_build,val_113.jpg,138_Drive5_PUBDOK_14_09_2024_Bingkai Sertif Simbolis.jpg,train,data/personal/train/real_baksos_build_113.jpg
+baksos_build,val_114.jpg,139_Drive5_KESEKRE_14_09_2024_ABSENSI (mahal bgt nangis).jpg,train,data/personal/train/real_baksos_build_114.jpg
+baksos_build,val_115.jpg,141_Drive5_PD_50k gorengan (9 September).jpg,train,data/personal/train/real_baksos_build_115.jpg
+baksos_build,val_116.jpg,142_Drive5_PD_es batu (9 September).jpg,train,data/personal/train/real_baksos_build_116.jpg
+baksos_build,val_117.jpg,143_Drive5_PD_30 risol (9 September).jpg,train,data/personal/train/real_baksos_build_117.jpg
+baksos_build,val_118.jpg,144_Drive5_PD_es batu (6 September).jpg,train,data/personal/train/real_baksos_build_118.jpg
+baksos_build,val_119.jpg,145_Drive5_PD_50k gorengan (6 September).jpg,train,data/personal/train/real_baksos_build_119.jpg
+baksos_build,val_120.jpg,146_Drive5_PD_teh pucuk 1 dus (5 September).jpg,train,data/personal/train/real_baksos_build_120.jpg
+baksos_build,val_121.jpg,147_Drive5_PD_suar collection (5 September).jpg,test,datasets/dataset_baksos_build/val/val_121.jpg
+baksos_build,val_122.jpg,148_Drive5_PD_35k Gorengan (5 September).jpg,train,data/personal/train/real_baksos_build_122.jpg
+baksos_build,val_123.jpg,149_Drive5_PD_es batu (5 September).jpg,test,datasets/dataset_baksos_build/val/val_123.jpg
+baksos_build,val_124.jpg,150_Drive5_PD_20 risol (3 September).jpg,test,datasets/dataset_baksos_build/val/val_124.jpg
+baksos_build,val_125.jpg,151_Drive5_Inti_09_09_2024_AbsensiAlprog.jpg,train,data/personal/train/real_baksos_build_125.jpg
+baksos_build,val_126.jpg,154_Drive5_KESEKRE_05_09_2024_ABSENSI.jpg,train,data/personal/train/real_baksos_build_126.jpg
+baksos_build,val_127.jpg,155_Drive5_Inti_6_9_2024(Absensi Pembukaan).jpg,train,data/personal/train/real_baksos_build_127.jpg
+baksos_build,val_128.jpg,156_Drive5_PUBDOK_05_09_2024_Print Sticker Sponsor_halaman_01.jpg,test,datasets/dataset_baksos_build/val/val_128.jpg
+baksos_build,val_129.jpg,157_Drive5_PD_25 basreng (29 Agustus).jpg,train,data/personal/train/real_baksos_build_129.jpg
+baksos_build,val_130.jpg,158_Drive5_PD_aqua 1 dus (28 Agustus).jpg,train,data/personal/train/real_baksos_build_130.jpg
+baksos_build,val_131.jpg,"159_Drive5_PUBDOK_01_09_2024_Tali Nametag, dan Temp_halaman_01.jpg",train,data/personal/train/real_baksos_build_131.jpg
+baksos_build,val_132.jpg,"160_Drive5_PUBDOK_01_09_2024_Print Backdrop, Cue Ca_halaman_01.jpg",test,datasets/dataset_baksos_build/val/val_132.jpg
+baksos_build,val_133.jpg,161_Drive5_PD_20 basreng (21 Agustus).jpg,train,data/personal/train/real_baksos_build_133.jpg
+baksos_build,val_134.jpg,162_Drive5_PD_30 risol (20 Agustus).jpg,test,datasets/dataset_baksos_build/val/val_134.jpg
+baksos_build,val_135.jpg,163_Drive5_PD_Materai 2 (14 agustus).jpg,train,data/personal/train/real_baksos_build_135.jpg
+baksos_build,val_136.jpg,164_Drive5_PD_risol 25 (6 Agustus).jpg,train,data/personal/train/real_baksos_build_136.jpg
+baksos_build,val_137.jpg,165_Drive5_PD_risol 25(25 Juli).jpg,test,datasets/dataset_baksos_build/val/val_137.jpg
+baksos_build,val_138.jpg,166_Drive5_PD_aqua 1 dus (25 Juli).jpg,train,data/personal/train/real_baksos_build_138.jpg
+baksos_build,val_139.jpg,167_Drive5_Inti_16_07_2024_FC_Proposal.jpg,test,datasets/dataset_baksos_build/val/val_139.jpg
+baksos_build,val_140.jpg,168_Drive5_Inti_16_07_2024_FC Proposal.jpg,train,data/personal/train/real_baksos_build_140.jpg
+baksos_build,val_141.jpg,169_Drive5_PD_risol 25(9 Juli).jpg,test,datasets/dataset_baksos_build/val/val_141.jpg
+baksos_build,val_142.jpg,171_Drive5_Kamper_25_06_2024_sewa proyektor.jpg,train,data/personal/train/real_baksos_build_142.jpg
+baksos_build,val_143.jpg,"172_Drive5_[PD]Senin, 1-juli-2024(30 risol).jpg",test,datasets/dataset_baksos_build/val/val_143.jpg
+baksos_build,val_144.jpg,"173_Drive5_[PD]Senin, 24-Juni-2024(risol 20).jpg",train,data/personal/train/real_baksos_build_144.jpg
+baksos_build,val_145.jpg,174_Drive5_Kamper_23_06_2024_Lakban Hitam.jpg,test,datasets/dataset_baksos_build/val/val_145.jpg
+baksos_build,val_146.jpg,176_Drive4_22 Juli 2025_Print Proposal.jpg,train,data/personal/train/real_baksos_build_146.jpg
+baksos_build,val_147.jpg,177_Drive4_16 Juli 2025_Rapat Inkoor II.jpg,train,data/personal/train/real_baksos_build_147.jpg
+baksos_build,val_148.jpg,178_Drive4_12 Juli 2025_Air Gelas 1 Dus (untuk tirta).jpg,train,data/personal/train/real_baksos_build_148.jpg
+baksos_build,val_149.jpg,179_Drive4_12 Juli 2025_Matur Piuning.jpg,train,data/personal/train/real_baksos_build_149.jpg
+baksos_build,val_150.jpg,180_Drive4_7 Juli 2025_ Rapat Perdana.jpg,train,data/personal/train/real_baksos_build_150.jpg
+baksos_build,val_151.jpg,181_Drive4_4 Juli 2025_Print Proposal.jpg,train,data/personal/train/real_baksos_build_151.jpg
+baksos_build,val_152.jpg,182_Drive4_28 Jun 2025_Nunas Baos.jpg,train,data/personal/train/real_baksos_build_152.jpg
+baksos_build,val_153.jpg,183_Drive4_20 Jun 2025_Rapat TS dan RAB.jpg,train,data/personal/train/real_baksos_build_153.jpg
+baksos_build,val_154.jpg,184_Drive4_19 Jun 2025_Take Video Oprec.jpg,test,datasets/dataset_baksos_build/val/val_154.jpg
+baksos_build,val_155.jpg,189_Drive5_WhatsApp Image 2024-09-15 at 11.42.10_190369ee.jpg,train,data/personal/train/real_baksos_build_155.jpg
+baksos_build,val_156.jpg,191_Drive5_WhatsApp Image 2024-09-15 at 11.42.09_d1c369f3.jpg,train,data/personal/train/real_baksos_build_156.jpg
+baksos_build,val_157.jpg,192_Drive5_WhatsApp Image 2024-09-15 at 11.42.05_7daf39fd.jpg,train,data/personal/train/real_baksos_build_157.jpg
+baksos_build,val_158.jpg,195_Drive5_WhatsApp Image 2024-09-15 at 11.42.09_5c8a7577.jpg,test,datasets/dataset_baksos_build/val/val_158.jpg
+baksos_build,val_159.jpg,196_Drive5_WhatsApp Image 2024-09-15 at 11.42.10_d2e0530c.jpg,test,datasets/dataset_baksos_build/val/val_159.jpg
+baksos_build,val_160.jpg,197_Drive5_photo_2024-07-01_12-19-48 (2).jpg,train,data/personal/train/real_baksos_build_160.jpg
+baksos_build,val_161.jpg,198_Drive5_photo_2024-07-01_12-19-48.jpg,train,data/personal/train/real_baksos_build_161.jpg
+baksos_build,val_162.jpg,201_Drive5_WhatsApp Image 2024-06-24 at 14.06.55.jpg,train,data/personal/train/real_baksos_build_162.jpg
+pilmapres,val_001.jpg,[Plakat]_26 Agustus 2026_Acara.jpg,train,data/personal/train/real_pilmapres_001.jpg
+pilmapres,val_002.jpg,[Selempang]_16 Agustus 2026_Acara.jpg,train,data/personal/train/real_pilmapres_002.jpg
+pilmapres,val_003.jpg,(JCO)_29 Agustus 2026_Inti.jpg,train,data/personal/train/real_pilmapres_003.jpg
+pilmapres,val_004.jpg,(Mixue)_29 Agustus 2026_Inti.jpg,train,data/personal/train/real_pilmapres_004.jpg
+pilmapres,val_005.jpg,(Moon Chicken)_29 Agustus 2026_Inti.jpg,train,data/personal/train/real_pilmapres_005.jpg
+pilmapres,val_006.jpg,[Baterai Mic]_23 Juli 2026_Kampertrans.jpg,test,datasets/dataset_pilmapres/val/val_006.jpg
+pilmapres,val_007.jpg,[Bensin Mobil Po 1]_22 Juli 2026_Kampertrans.jpg,train,data/personal/train/real_pilmapres_007.jpg
+pilmapres,val_008.jpg,[Lakban Kain]_22 Juli 2026_Kampertrans.jpg,train,data/personal/train/real_pilmapres_008.jpg
+pilmapres,val_009.jpg,[Lakban Kain]_28 Agustus 2026_Kampertrans.jpg,test,datasets/dataset_pilmapres/val/val_009.jpg
+pilmapres,val_010.jpg,[Paku Kayu]_22 Juli 2026_Kampertrans.jpg,train,data/personal/train/real_pilmapres_010.jpg
+pilmapres,val_011.jpg,[Uang Bensin]_20 Juni 2026_Kampertrans.jpg,train,data/personal/train/real_pilmapres_011.jpg
+pilmapres,val_012.jpg,[27 Juli 2026]_Mebanten TM_Konsumroh.jpg,train,data/personal/train/real_pilmapres_012.jpg
+pilmapres,val_013.jpg,[Air 1 dus]_8 Juni 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_013.jpg
+pilmapres,val_014.jpg,[Air isi ulang gladi]_22 Juli 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_014.jpg
+pilmapres,val_015.jpg,[air isi ulang]_28 Agustus 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_015.jpg
+pilmapres,val_016.jpg,[Canang Ceper]_24 Agustus 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_016.jpg
+pilmapres,val_017.jpg,[Canang Gladi]_22 Juli 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_017.jpg
+pilmapres,val_018.jpg,[canang gladi]_28 Agustus 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_018.jpg
+pilmapres,val_019.jpg,[Canang Rapat Perdana]_22 Juni 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_019.jpg
+pilmapres,val_020.jpg,[Canang Rapum I]_6 Juli 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_020.jpg
+pilmapres,val_021.jpg,[Canang Ratek]_20 Juli 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_021.jpg
+pilmapres,val_022.jpg,[Dupa 1 bungkus]_8 Juni 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_022.jpg
+pilmapres,val_023.jpg,[Keperluan Gladi]_22 Juli 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_023.jpg
+pilmapres,val_024.jpg,[Keperluan Hari H]_22 Juli 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_024.jpg
+pilmapres,val_025.jpg,[Keperluan Ratek]_20 Juli 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_025.jpg
+pilmapres,val_026.jpg,[Keperluan Sebelum Rapat]_8 Juni 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_026.jpg
+pilmapres,val_027.jpg,[Konsum Hari H Penutupan]_29 Agustus 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_027.jpg
+pilmapres,val_028.jpg,[Lekesan & Rarapan Rapum I]_6 Juli 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_028.jpg
+pilmapres,val_029.jpg,[Lekesan]_24 Agustus 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_029.jpg
+pilmapres,val_030.jpg,[Lekesan]_28 Agustus 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_030.jpg
+pilmapres,val_031.jpg,[Mapur]_20 Juni 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_031.jpg
+pilmapres,val_032.jpg,[Mebanten Hari H Pembukaan]_23 Juli 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_032.jpg
+pilmapres,val_033.jpg,[Mebanten Rapat Inkoor]_29 Juni 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_033.jpg
+pilmapres,val_034.jpg,[Mebanten Rapum II]_10 Agustus 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_034.jpg
+pilmapres,val_035.jpg,[Mebanten Wawancara CU]_8 Agustus 2026_Konsumroh.jpeg,train,data/personal/train/real_pilmapres_035.jpg
+pilmapres,val_036.jpg,[Nasi Kotak Hari H Pembukaan]_23 Juli 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_036.jpg
+pilmapres,val_037.jpg,[Snackbox Pembukaan]_23 Juli 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_037.jpg
+pilmapres,val_038.jpg,[Snackbox Undangan Penutupan]_29 Agustus 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_038.jpg
+pilmapres,val_039.jpg,[Trashbag hari h penutupan]_28 Agustus 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_039.jpg
+pilmapres,val_040.jpg,[Trashbag]_22 Juli 2026_Konsumroh.jpg,test,datasets/dataset_pilmapres/val/val_040.jpg
+pilmapres,val_041.jpg,{Keperluan Hari H Penutupan]_28 Agustus 2026_Konsumroh.jpg,train,data/personal/train/real_pilmapres_041.jpg
+pilmapres,val_042.jpg,[DP BAJU PANITIA]_4 Juli 2026_PD.jpg,train,data/personal/train/real_pilmapres_042.jpg
+pilmapres,val_043.jpg,(Cetak Sertifikat)_20 September 2026_Pubdok.jpg,train,data/personal/train/real_pilmapres_043.jpg
+pilmapres,val_044.jpg,[Backdrop]_20 Juli 2026_Pubdok.jpeg,train,data/personal/train/real_pilmapres_044.jpg
+pilmapres,val_045.jpg,[Bingkai Simbolis Juri]_28 Agustus 2026_Pubdok.jpg,train,data/personal/train/real_pilmapres_045.jpg
+pilmapres,val_046.jpg,[Casing Name Tag]_11 Juli 2026_Pubdok.jpeg,test,datasets/dataset_pilmapres/val/val_046.jpg
+pilmapres,val_047.jpg,[Cetak Design Name Tag]_20 Juli 2026_Pubdok.jpg,train,data/personal/train/real_pilmapres_047.jpg
+pilmapres,val_048.jpg,[Cetak Sertifikat Revisi]_26 September 2026_Pubdok.jpg,train,data/personal/train/real_pilmapres_048.jpg
+pilmapres,val_049.jpg,[Pigura foto]_22 Juli 2026_Pubdok.jpg,train,data/personal/train/real_pilmapres_049.jpg
+PKMTI,val_001.jpg,"10 Agustus 2026 - Nota cetak cue card, nametag, sticker + jasa potong.pdf",train,data/personal/train/real_pkmti_001.jpg
+PKMTI,val_002.jpg,21 Agustus 2026 - Kamper_Kartu Tri.jpeg,test,datasets/dataset_PKMTI/val/val_002.jpg
+PKMTI,val_003.jpg,21 Agustus 2026 - Kamper_Kuota.jpeg,test,datasets/dataset_PKMTI/val/val_003.jpg
+PKMTI,val_004.jpg,21 Agustus 2026 - Kamper_Lakban.jpeg,test,datasets/dataset_PKMTI/val/val_004.jpg
+PKMTI,val_005.jpg,8 Juli 2026 - Nota yoyo dan frame id card.pdf,train,data/personal/train/real_pkmti_005.jpg
+PKMTI,val_006.jpg,8 Juli 2026 - Nota yoyo dan frame id card.pdf,train,data/personal/train/real_pkmti_006.jpg
+PKMTI,val_007.jpg,Air isi ulang - 21 Agustus 2026.jpeg,test,datasets/dataset_PKMTI/val/val_007.jpg
+PKMTI,val_008.jpg,Banten Gladi dan pembukaan - 18 Agustus 2026.jpeg,train,data/personal/train/real_pkmti_008.jpg
+PKMTI,val_009.jpg,Banten Matur Piuning - 13 Juni 2026.jpeg,train,data/personal/train/real_pkmti_009.jpg
+PKMTI,val_010.jpg,Banten Nunas Baos - 10 Juni 2026.jpeg,train,data/personal/train/real_pkmti_010.jpg
+PKMTI,val_011.jpg,Fotocopy SK - 27 Juli 2026.jpeg,train,data/personal/train/real_pkmti_011.jpg
+PKMTI,val_012.jpg,Nasi panit pembukaan - 18 Agustus 2026.jpeg,train,data/personal/train/real_pkmti_012.jpg

@@ -1,0 +1,21 @@
+split,idx,name,kategori,catatan
+cord_test,8,cord_test_008,halusinasi_item,Dua sub-item topping berharga nol masuk ke menu dan subtotal 45.455 dianggap total.
+cord_test,9,cord_test_009,lainnya,"GT menggabung angka ""1"" ke nama item tanpa total; prediksi memisahkannya secara wajar."
+cord_test,12,cord_test_012,halusinasi_item,"Model mengulang item ""BLUS WANITA"" tiga kali dan menyertakan kode SKU pada tas belanja."
+cord_test,16,cord_test_016,halusinasi_item,Tiga sub-item topping berharga nol masuk ke menu dan uang tunai 100.000 dianggap total.
+cord_test,31,cord_test_031,halusinasi_item,"Menduplikasi ""SALMON PESTO"" empat kali serta memasukkan baris subtotal dan service charge sebagai item."
+cord_test,99,cord_test_099,halusinasi_item,Sub-item paket berharga nol dan baris nama kue terbungkus masuk menjadi delapan item ekstra.
+cord_test,39,cord_test_039,kualitas_foto,Foto sangat gelap dan tinta dot-matrix pudar; dua item bawah terlewat serta nama terdistorsi.
+cord_test,43,cord_test_043,salah_baca_angka,"Nominal salah baca digit (165000 jadi 115500 dan 16500), qty 6 terlewat, sub-item terpisah."
+cord_test,2,cord_test_002,kualitas_foto,Bayangan gelap dan blur menutupi awal teks sehingga nama item salah eja plus sub-item.
+cord_test,98,cord_test_098,salah_baca_angka,"Harga 77.000 dan 59.000 salah terbaca 5.000 serta subtotal, servis, dan pajak menjadi item."
+lokal_68,17,val_062.jpg,halusinasi_item,"Teks header toko, tanggal, nomor HP, dan sisa pembayaran diprediksi sebagai lima item ekstra."
+lokal_68,34,val_112.jpg,nama_item_panjang,"Spesifikasi cetak multi-baris tergabung ke nama item, kop jadi item, item terakhir berulang."
+lokal_68,39,val_132.jpg,halusinasi_item,"Item pertama terlewat pada scan binarized dan ""Potong Mesin Besar"" terulang lima belas kali."
+lokal_68,42,val_139.jpg,item_terlewat_tergabung,Semua item tulis tangan dan total terlewat pada kertas sobek; hanya nama toko terdeteksi.
+lokal_68,64,val_002.jpg,halusinasi_item,"Tiga baris layanan pada kop nota menjadi item ekstra; label ""TOTAL Rp."" jadi total."
+lokal_68,54,val_022.jpg,halusinasi_item,"Item ""dupa"" dan total benar, tetapi nomor nota dan judul tabel menjadi item ekstra."
+lokal_68,0,val_001.jpg,lainnya,Tulisan tangan kursif pada nota terlipat membuat kop toko jadi item dan nama/qty keliru.
+lokal_68,49,val_006.jpg,kualitas_foto,"Noda termal pudar mengacaukan ekstraksi; item utama terlewat, metode bayar dan tanggal jadi total."
+lokal_68,53,val_018.jpg,halusinasi_item,"Nilai item ""Canang ceper"" dan total hampir tepat, tetapi item diduplikasi menjadi dua baris."
+lokal_68,65,val_003.jpg,lainnya,Screenshot transaksi digital dengan modal bertumpuk memicu ID transaksi dan teks UI menjadi item.

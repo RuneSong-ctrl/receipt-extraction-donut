@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Bobot model dan checkpoint (diunduh dari Google Drive, lihat README)
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+
+# Dataset CORD v2 (diunduh dari Hugging Face)
+datasets/cord-v2/
+
+# Foto asli dan salinan lama, tidak dipakai notebook
+datasets/dataset_*/raw/
+datasets/dataset_*/*_lama/
+temp/
+
+# Lain-lain
+.env
+.DS_Store
+Thumbs.db

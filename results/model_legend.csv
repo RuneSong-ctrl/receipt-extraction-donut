@@ -1,0 +1,5 @@
+Inisial,Model,Keterangan
+M,donut-cord-4label,"Fine-tune CORD v2 + 155 nota lokal, 4 label"
+B,donut-cord-full,"Fine-tune CORD v2 + 155 nota lokal, semua field"
+A,donut-base-finetuned-cord-v2,Model resmi Naver (tanpa training tambahan)
+F,donut-base,Base model tanpa fine-tuning
